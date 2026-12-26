@@ -1,0 +1,10 @@
+%d ou %i int
+%f float /double
+%c char (única letra)
+%s cadeia (string, exibe mais letras)
+%e notação
+%hd short int
+%ld long int
+%hu unsigned short
+%u unsigned
+%lu unsigned long
