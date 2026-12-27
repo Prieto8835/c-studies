@@ -1,3 +1,5 @@
+[🇧🇷 Português](README.pt-br.md) | [🇺🇸 English](README.md)
+
 # C Studies 💻
 
 Repository dedicated to my journey of learning the C programming language, practicing programming logic, and developing problem-solving skills.
