@@ -19,26 +19,6 @@ Minha principal fonte de aprendizado é um curso estruturado de programação em
 | MD02 | Operadores | 📖 Em andamento |
 | MD03 | Estruturas de Controle (Condicionais) | ⏳ Próximo |
 
-## 📂 Estrutura do Repositório
-
-```text
-c-studies/
-│
-├── anotacoes/
-│   ├── case.c
-│   ├── controle-de-temperatura.c
-│   └── if and else.c
-│
-├── M01/
-│   ├── EX000.c
-│   ├── EX001.c
-│   ├── EX002.c
-│   ├── ...
-│   └── M01A01.c
-│
-└── README.md
-```
-
 ### 📁 Organização das Pastas
 
 - **anotacoes/** — Exemplos de código e anotações práticas sobre conceitos de programação estudados durante o curso e em materiais complementares.

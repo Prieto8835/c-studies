@@ -19,26 +19,6 @@ My main learning resource is a structured C programming course, organized into m
 | MD02 | Operators | 📖 In Progress |
 | MD03 | Control Structures (Conditionals) | ⏳ Upcoming |
 
-## 📂 Repository Structure
-
-```text
-c-studies/
-│
-├── anotacoes/
-│   ├── case.c
-│   ├── controle-de-temperatura.c
-│   └── if and else.c
-│
-├── M01/
-│   ├── EX000.c
-│   ├── EX001.c
-│   ├── EX002.c
-│   ├── ...
-│   └── M01A01.c
-│
-└── README.md
-```
-
 ### 📁 Folder Organization
 
 - **anotacoes/** — Code examples and practical notes about programming concepts studied during the course and through additional learning resources.
